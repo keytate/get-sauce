@@ -1,0 +1,1 @@
+Baseline marker for Keytate CI validation. Not code; lets path-filtered workflows run on the unchanged default branch.
